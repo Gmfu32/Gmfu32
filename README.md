@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm Ammar Ibrahim!</h1>
 <h3 align="center"> Senior Software Engineering Student @ APU | AI & Data Enthusiast.</h3>
 
-- 🤖 Former AI & Data Analyst Intern @ Allianz
 - 📊 Former AI & Data Scientist Intern @ Teleperformance
 - 🚀 Passionate about AI, Data Analytics, Automation, and Software Development
 - 🌱 I’m currently learning: **Machine Learning (Supervised Learning)**
