@@ -1,12 +1,10 @@
 <h1 align="center">Hi, I'm Ammar Ibrahim!</h1>
 <h3 align="center"> Senior Software Engineering Student @ APU | AI & Data Enthusiast.</h3>
 
+- 🏢 Former AI & Data Analyst @ Allianz Insurance
 - 📊 Former AI & Data Scientist Intern @ Teleperformance
 - 🚀 Passionate about AI, Data Analytics, Automation, and Software Development
-- 🌱 I’m currently learning: **Machine Learning (Supervised Learning)**
-
-- 👨‍💻 All of my projects are available at: [Portfolio](https://my-portfolio-two-gmfu32.vercel.app/)
-
+- 🌱 I’m currently learning: ** RAG **
 - ⚡ Fun fact: **I’m a Night Owl Coder🦉**
 - ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31mncmlqehfy7r3fhrdkkisw47na)
 
