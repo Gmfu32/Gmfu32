@@ -4,7 +4,7 @@
 - 🏢 Former AI & Data Analyst @ Allianz Insurance
 - 📊 Former AI & Data Scientist Intern @ Teleperformance
 - 🚀 Passionate about AI, Data Analytics, Automation, and Software Development
-- 🌱 I’m currently learning: ** RAG **
+- 🌱 I’m currently learning: RAG 
 - ⚡ Fun fact: **I’m a Night Owl Coder🦉**
 - ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31mncmlqehfy7r3fhrdkkisw47na)
 
